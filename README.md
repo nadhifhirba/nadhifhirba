@@ -1,6 +1,6 @@
 # Nadhif Hirba (NHADesign)
 
-Packaging and brand designer in Jakarta, Indonesia. I design labels and packaging, then build the 3D, renders, and motion myself. Open to packaging and product-visualisation work.
+Packaging and brand designer in Jakarta, Indonesia. I design labels and packaging, then build the 3D, renders, and motion myself. I also take on packaging and product-visualisation projects.
 
 ## Featured Projects
 
