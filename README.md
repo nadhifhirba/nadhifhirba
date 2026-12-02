@@ -19,7 +19,7 @@ Autonomous daily briefing agent. Aggregates X bookmarks, news, and personal data
 ### [Radius Flight App](https://github.com/nadhifhirba/radius-flight-app)
 Flight price tracking with Google Flights scraping. Vanilla JS + Python serverless on Vercel.
 
-### [CLI Museum](https://github.com/nadhifhirba/cli-museum)
+### [CLI Quote Museum](https://github.com/nadhifhirba/cli-museum)
 A curated museum of memorable lines from CLI coding sessions. React + Vite + MCP.
 
 ## Tech Stack
